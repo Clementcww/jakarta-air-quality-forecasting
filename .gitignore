@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Data — keep raw under VCS only if it's redistributable; competition data isn't.
+data/raw/**
+!data/raw/.gitkeep
+data/processed/**
+!data/processed/.gitkeep
+
+# Trained model artifacts (regenerate with `python -m src.models.train_*`)
+models/**
+!models/.gitkeep
+
+# Submissions are outputs, not source
+submissions/**
+!submissions/.gitkeep
+
+# Reports / figures
+reports/figures/**
+!reports/figures/.gitkeep
+
+# CatBoost cache
+catboost_info/
+
+# Editors
+.idea/
+.vscode/
+*.swp
+.DS_Store
